@@ -1,2 +1,2 @@
 # Aghanim-Spiel
-PC Adaption meines Brettspiels "Aghanim"
+Deutsche PC Adaption meines Brettspiels "Aghanim"
